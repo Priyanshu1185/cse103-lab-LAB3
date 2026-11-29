@@ -1,0 +1,45 @@
+
+FPL20 - Sample Test Cases
+
+TEST CASE 1
+Input:
+4
+Rahul 85 90
+Aman 55 80
+Priya 70 80
+Karan 90 70
+
+Output:
+ Name  Marks  Attendance
+Rahul     85        90.0
+Priya     70        80.0
+Total Eligible Students: 2
+
+
+TEST CASE 2
+Input:
+3
+Rahul 50 90
+Aman 80 60
+Priya 40 50
+
+Output:
+No Eligible Students
+Total Eligible Students: 0
+
+
+TEST CASE 3
+Input:
+4
+Rahul 80 90
+Aman 80 85
+Priya 90 95
+Karan 80 95
+
+Output:
+ Name  Marks  Attendance
+Priya     90        95.0
+Aman      80        85.0
+Karan     80        95.0
+Rahul     80        90.0
+Total Eligible Students: 4
